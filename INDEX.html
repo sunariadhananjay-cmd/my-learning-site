@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHANANJAY SUNARIA</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color:white;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    h1 {
+        color: green;
+    }
+
+    nav a {
+        display: inline-block;
+        background-color: yellow;
+        color:red;
+        padding: 20px 30px;
+        margin: 10px;
+        border-radius: 16px;
+        text-decoration: none;
+    }
+
+    nav a:hover {
+        background-color: green;
+        color: white;
+    }
+    h2 {
+        color:green;
+    }
+    table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: green;
+    color: white;
+}
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: whitesmoke;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 2px solid green;
+}
+
+img {
+    border-radius: 12px;
+}
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+@media (max-width: 600px) {
+    .intro {
+        flex-direction: column;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    nav a {
+        padding: 12px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+    <header>
+    <h1>CHEMISTRY PADH LO</h1>
+    <nav>
+        <a href="#contents">contents</a>
+        <a href="#contact">Ask me</a>
+        </nav>
+    </header>
+        <main>
+            <section id="contents">
+         <div class="intro">
+    <img src="hi.jpeg" alt="a person with mountain in background" width="300">
+    <div>
+        <p>HI everyone myself <strong>Dhananjay</strong></p>
+        <p>Today i will teach you about <strong>chemistry</strong></p>
+    </div>
+</div>
+    <ul>
+        <li>organic chemistry</li>
+        <li>inorganic chemistry</li>
+        <li>physical chemistry</li>
+    </ul>
+   <table>
+        <tr>
+            <th>Branch</th>
+            <th>what it studies</th>
+            </tr>
+            <tr>
+                <td>organic chemistry</td>
+                <td>carbon compounds</td>
+            </tr>
+            <tr> 
+                <td>inorganic chemistry</td>
+                <td>periodic tables</td>
+                </tr>
+                <tr>
+                    <td>physical chemistry</td>
+                    <td>thermodynamics</td>
+                    </tr>
+
+    </table>
+    </section>
+    <section id="contact">
+
+    <h2>Ask me a question</h2>
+<form>
+    <label for="name">Your name:</label>
+    <input type="text" id="name" name="name">
+    <br>
+
+    <label for="email">Your email:</label>
+    <input type="email" id="email" name="email">
+    <br>
+
+    <label for="question">Your question:</label>
+    <textarea id="question" name="question"></textarea>
+    <br>
+    <button type="submit">Send</button>
+</form>
+</section>
+</main>
+</body>
+</html>
